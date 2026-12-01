@@ -23,3 +23,7 @@ Run the tests with `cargo test --locked`.
 ## Current scope
 
 The metric operates on submitted control-flow edges. Atto source parsing and algorithmic bounds are future work.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
