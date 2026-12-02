@@ -1,0 +1,6 @@
+entry begin
+edge begin left
+edge begin right
+edge left exit
+edge right exit
+edge dead ignored

@@ -1,11 +1,29 @@
-# atto-complexity.rs
+# Measure control-flow graph complexity
 
-Structural and algorithmic complexity diagnostics for Atto source and call graphs.
+Report reachable nodes, edges and the cyclomatic number for a single-entry control-flow graph with one reachable sink. Repeated edges count once and disconnected nodes do not contribute.
 
-## First milestone
+## Input
 
-Produce an evidence-backed report for a small set of recursive and nested-loop examples.
+Use `entry NODE` and `edge FROM TO`. Include explicit exit edges so the reachable graph has exactly one sink.
 
-## Status
+## Run
 
-This repository currently documents the proposed scope.
+```sh
+cargo run --locked < examples/input.txt
+```
+
+Expected stdout:
+
+```text
+nodes=4 edges=4 cyclomatic=2
+```
+
+Run the tests with `cargo test --locked`.
+
+## Current scope
+
+The metric operates on submitted control-flow edges. Atto source parsing and algorithmic bounds are future work.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
