@@ -91,7 +91,7 @@ mod tests {
     #[test]
     fn example() {
         assert_eq!(
-            run(include_str!("../examples/input.txt"), &[]).unwrap(),
+            run(include_str!("../../examples/input.txt"), &[]).unwrap(),
             "nodes=4 edges=4 cyclomatic=2\n"
         );
     }
