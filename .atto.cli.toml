@@ -1,0 +1,16 @@
+# Packaging descriptor only; not release-qualified.
+schema_version = "1"
+
+[package]
+name = "atto-complexity"
+version = "0.1.0"
+kind = "cli"
+description = "AttoLang complexity CLI (existing bounded implementation)"
+license = "UNLICENSED"
+
+[package.repository]
+vcs = "git"
+url = "https://github.com/atto-lang/atto-complexity.rs"
+
+[cli]
+name = "atto-complexity"
